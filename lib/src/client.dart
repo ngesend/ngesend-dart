@@ -7,7 +7,7 @@ import 'transport.dart';
 const String defaultBaseUrl = 'https://api.ngesend.dev';
 
 /// Current semantic version of the `ngesend` Dart SDK.
-const String sdkVersion = '0.1.0';
+const String sdkVersion = '1.0.0';
 
 /// Official zero-dependency Dart SDK client for the ngesend transactional email API.
 ///

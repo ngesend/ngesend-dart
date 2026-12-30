@@ -2,7 +2,7 @@ name: ngesend
 description: >-
   Official zero-dependency Dart SDK for the ngesend transactional email API,
   with batch sending, domains, templates, and HMAC-SHA256 webhook verification.
-version: 0.1.0
+version: 1.0.0
 homepage: https://ngesend.dev
 repository: https://github.com/ngesend/ngesend-dart
 issue_tracker: https://github.com/ngesend/ngesend-dart/issues

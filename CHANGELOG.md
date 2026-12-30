@@ -1,3 +1,7 @@
+## 1.0.0
+
+- First stable release for the ngesend REST API v1 contract (all tests passing, no breaking changes).
+
 ## 0.1.0
 
 - Initial release of the official zero-dependency `ngesend` Dart SDK.
